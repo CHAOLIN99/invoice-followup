@@ -1,4 +1,4 @@
-# Opens a deep-clean issue after every 5th merged PR (scripts/deep-clean-due.sh).
+# Opens a deep-clean issue after every 3rd merged PR (scripts/deep-clean-due.sh).
 # Runs on push to main, not pull_request, so PRs from forks get a token that can open issues.
 name: Deep clean cadence
 

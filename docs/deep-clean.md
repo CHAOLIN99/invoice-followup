@@ -1,6 +1,6 @@
 # Deep clean
 
-A cleanup pass after every 5 merged PRs. `.github/workflows/deep-clean.yml` opens a `deep-clean` issue listing those PRs; `sh scripts/deep-clean-due.sh` shows the count locally. This file is read only during a deep clean, so it costs nothing in other sessions.
+A cleanup pass after every 3 merged PRs. `.github/workflows/deep-clean.yml` opens a `deep-clean` issue listing those PRs; `sh scripts/deep-clean-due.sh` shows the count locally. This file is read only during a deep clean, so it costs nothing in other sessions.
 
 Goal: the code and docs get smaller and truer. No new features, no behaviour changes.
 

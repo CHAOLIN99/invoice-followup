@@ -1,9 +1,9 @@
 #!/bin/sh
 # Counts PRs merged since the last deep-clean issue. With --open, opens a new
-# deep-clean issue listing them once there are at least $DEEP_CLEAN_EVERY (default 5).
+# deep-clean issue listing them once there are at least $DEEP_CLEAN_EVERY (default 3).
 # Needs the GitHub CLI (gh) signed in, or GH_TOKEN in CI.
 set -e
-EVERY=${DEEP_CLEAN_EVERY:-5}
+EVERY=${DEEP_CLEAN_EVERY:-3}
 LABEL=deep-clean
 
 if [ "$(gh issue list --label "$LABEL" --state open --json number --jq length)" -gt 0 ]; then
